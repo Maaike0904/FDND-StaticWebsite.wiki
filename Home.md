@@ -1,0 +1,1 @@
+Lees [hier](https://github.com/sannevanseeventer/FDND-StaticWebsite/wiki) de wiki 😄 
